@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "500558489506",
+    "project_id": "collegemate-628f9",
+    "storage_bucket": "collegemate-628f9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:500558489506:android:98ec942e3f5ae49c74f4fb",
+        "android_client_info": {
+          "package_name": "week11.st8752.finalproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjO37KCX0jMXkm43I4AByI-QOce3qIErk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
