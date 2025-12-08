@@ -1,6 +1,6 @@
 package week11.st8752.finalproject.ui.auth
 //Shivank Panchhi: 991676387
-//Akshaj Rana: 991676387
+// Akshaj Rana: 991676952
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*

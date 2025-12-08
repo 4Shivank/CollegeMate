@@ -1,6 +1,6 @@
 package week11.st8752.finalproject.ui
 //Shivank Panchhi: 991676387
-//Akshaj Rana: 991676387
+// Akshaj Rana: 991676952
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ExitToApp
@@ -26,6 +26,7 @@ import com.google.firebase.auth.auth
 import week11.st8752.finalproject.ui.attendance.AttendanceScreen
 import week11.st8752.finalproject.ui.home.HomeScreen
 import week11.st8752.finalproject.ui.notes.NotesScreen
+import week11.st8752.finalproject.ui.studybuddy.StudyBuddyScreen
 import week11.st8752.finalproject.ui.tasks.TasksScreen
 import week11.st8752.finalproject.ui.timetable.TimetableScreen
 
@@ -100,6 +101,7 @@ fun DashboardScreen(
             composable(Screen.Attendance.route) { AttendanceScreen() }
             composable(Screen.Tasks.route) { TasksScreen() }
             composable(Screen.Notes.route) { NotesScreen() }
+            composable(Screen.StudyBuddy.route) { StudyBuddyScreen() }
         }
     }
 }

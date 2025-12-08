@@ -1,11 +1,12 @@
 package week11.st8752.finalproject.ui
 //Shivank Panchhi: 991676387
-//Akshaj Rana: 991676387
+// Akshaj Rana: 991676952
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Assignment
 import androidx.compose.material.icons.filled.Book
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.List
+import androidx.compose.material.icons.filled.LocationOn
 import androidx.compose.material.icons.filled.Schedule
 import androidx.compose.ui.graphics.vector.ImageVector
 
@@ -26,6 +27,8 @@ sealed class Screen(
     object Attendance : Screen("attendance", "Attendance", Icons.Default.List)
     object Tasks : Screen("tasks", "Tasks", Icons.Default.Assignment)
     object Notes : Screen("notes", "Notes", Icons.Default.Book)
+
+    object StudyBuddy : Screen("studyBuddy", "Study Buddy", Icons.Default.LocationOn)
 }
 
 // Screens that should appear in the bottom navigation bar
@@ -34,5 +37,6 @@ val bottomNavScreens = listOf(
     Screen.Timetable,
     Screen.Attendance,
     Screen.Tasks,
-    Screen.Notes
+    Screen.Notes,
+    Screen.StudyBuddy
 )

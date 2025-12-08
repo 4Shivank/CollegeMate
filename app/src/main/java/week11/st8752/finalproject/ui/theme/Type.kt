@@ -1,5 +1,6 @@
 package week11.st8752.finalproject.ui.theme
-
+//Shivank Panchhi: 991676387
+// Akshaj Rana: 991676952
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontFamily

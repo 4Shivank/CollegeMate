@@ -1,5 +1,6 @@
 package week11.st8752.finalproject.ui.theme
-
+//Shivank Panchhi: 991676387
+// Akshaj Rana: 991676952
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
